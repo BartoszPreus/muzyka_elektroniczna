@@ -15,7 +15,7 @@ class Aplikacja(tk.Tk):
         super().__init__()
         self.silnik = silnik
         self.teksty = teksty
-        self.napisy = teksty["aplikacja"]
+        self.napisy = teksty["interfejs"]
         self.wybor = tk.StringVar()
         self.biezace_pytanie = None
         self.biezacy_album = None
@@ -66,13 +66,15 @@ class Aplikacja(tk.Tk):
 
         self.odswiez()
 
-    def album(self, symbol):
-        if symbol in self.teksty["albumy"]:
-            return self.teksty["albumy"][symbol]
-        return self.teksty["tematy"][symbol]
+    def album(self, temat):
+        if temat in self.teksty["albumy"]:
+            return self.teksty["albumy"][temat]
+        return self.teksty["start"]
 
-    def odpowiedz_tekst(self, symbol):
-        return self.teksty["odpowiedzi"][symbol]
+    def reakcja(self, temat, symbol):
+        if symbol == "to-jest-to":
+            return self.teksty["to-jest-to"]
+        return self.album(temat)["reakcje"][symbol]
 
     def odswiez(self, zaznaczona=None):
         if zaznaczona is None:
@@ -105,7 +107,7 @@ class Aplikacja(tk.Tk):
         self.lbl_pytanie.config(text=self.teksty["pytania"][pytanie["rodzaj"]])
 
         for opcja in pytanie["opcje"]:
-            tk.Radiobutton(self.ramka_opcji, text=self.odpowiedz_tekst(opcja), value=opcja,
+            tk.Radiobutton(self.ramka_opcji, text=self.reakcja(pytanie["temat"], opcja), value=opcja,
                            variable=self.wybor, tristatevalue="brak", bg=TLO, fg=TEKST,
                            selectcolor=TLO, activebackground=TLO, activeforeground=TEKST,
                            highlightthickness=0, font=("Segoe UI", 11), wraplength=520,
@@ -134,9 +136,11 @@ class Aplikacja(tk.Tk):
         self.lista_sciezki.config(state="normal")
         self.lista_sciezki.delete("1.0", "end")
         sciezka = self.silnik.sciezka()
+        poprzedni = "start"
         for krok, album, powod in sciezka:
             opis = self.album(album)
-            powod_tekst = self.napisy["powod"].format(powod=self.odpowiedz_tekst(powod))
+            powod_tekst = self.napisy["powod"].format(powod=self.reakcja(poprzedni, powod))
+            poprzedni = album
             self.lista_sciezki.insert("end", powod_tekst + "\n", "powod")
             linia = f"{krok}. {opis['wykonawca']} - {opis['tytul']}\n\n"
             if wniosek is not None and krok == len(sciezka):
@@ -167,4 +171,4 @@ class Aplikacja(tk.Tk):
             return
         opis = self.album(self.biezacy_album)
         zapytanie = urllib.parse.quote_plus(opis["wykonawca"] + " " + opis["tytul"] + " full album")
-        webbrowser.open(self.teksty["wyszukiwanie"].format(zapytanie=zapytanie))
+        webbrowser.open(self.napisy["wyszukiwanie"].format(zapytanie=zapytanie))

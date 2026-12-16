@@ -1,5 +1,5 @@
 {
-  "aplikacja": {
+  "interfejs": {
     "tytul": "Muzyka elektroniczna dla ludzi, którzy nie lubią muzyki elektronicznej",
     "podtytul": "System ekspercki prowadzący słuchacza po albumach (na podstawie wykresu v1.0)",
     "krok": "Krok {krok}",
@@ -11,284 +11,373 @@
     "brak_wyboru": "Najpierw wybierz jedną z odpowiedzi.",
     "wniosek_naglowek": "Twój album to:",
     "wniosek_opis": "Długość twojej ścieżki: {liczba}. Jeśli chcesz, cofnij się i spróbuj innej drogi.",
-    "powod": "bo: „{powod}”"
+    "powod": "bo: „{powod}”",
+    "wyszukiwanie": "https://www.youtube.com/results?search_query={zapytanie}"
   },
   "pytania": {
     "wybor-startu": "Od czego zaczynamy?",
     "ocena-albumu": "Posłuchaj tego albumu. Co o nim myślisz?",
     "koniec-sciezki": "To koniec tej ścieżki na wykresie. Jeśli to nie to, cofnij się i spróbuj innej drogi."
   },
-  "tematy": {
-    "gust-muzyczny": {
-      "wykonawca": "Witaj!",
-      "tytul": "Wybierz, jaką muzykę lubisz, a poprowadzę cię przez kolejne albumy."
+  "start": {
+    "wykonawca": "Witaj!",
+    "tytul": "Wybierz, jaką muzykę lubisz, a poprowadzę cię przez kolejne albumy.",
+    "reakcje": {
+      "lubie-rock": "Lubię rock",
+      "lubie-rap": "Lubię rap",
+      "zaczynam-od-discovery": "Zacznę od „Discovery” Daft Punk"
     }
   },
+  "to-jest-to": "To jest to! Zostaję przy tym albumie",
   "albumy": {
     "radiohead-ok-computer": {
       "wykonawca": "Radiohead",
-      "tytul": "OK Computer"
+      "tytul": "OK Computer",
+      "reakcje": {
+        "to-wciaz-zwykly-rock": "Fajne, ale to w sumie zwykły rock!"
+      }
     },
     "radiohead-kid-a": {
       "wykonawca": "Radiohead",
-      "tytul": "Kid A"
+      "tytul": "Kid A",
+      "reakcje": {
+        "nawet-to-za-duzo-elektroniki": "Nawet tu jest dla mnie za dużo elektroniki",
+        "wiecej-bitow-i-piskow": "Spodobały mi się te bity i elektroniczne piski. Więcej tego",
+        "jeszcze-nie-bez-gitar": "Fajne, ale nie jestem jeszcze gotów porzucić gitar",
+        "wiecej-elektroniki-z-wokalem": "Dziwne, ale dobre! Może więcej elektroniki, ale wciąż z wokalem"
+      }
     },
     "godspeed-lift-your-skinny-fists": {
       "wykonawca": "Godspeed You! Black Emperor",
-      "tytul": "Lift Your Skinny Fists Like Antennas to Heaven"
+      "tytul": "Lift Your Skinny Fists Like Antennas to Heaven",
+      "reakcje": {
+        "elektronika-z-narastaniem": "Uwielbiam te narastania! Spróbuję elektroniki, która też tak robi",
+        "duzo-bardziej-minimalistycznie": "Dam radę, ale dużo bardziej minimalistycznie",
+        "postrockowa-struktura-i-rozmach": "Podoba mi się post-rockowa budowa utworów i ich rozmach"
+      }
     },
     "the-knife-silent-shout": {
       "wykonawca": "The Knife",
-      "tytul": "Silent Shout"
+      "tytul": "Silent Shout",
+      "reakcje": {
+        "za-dziwne": "Za dziwne!",
+        "bez-wokalu-i-bardziej-skupione": "Wyrzuć wokal. Bardziej skupione"
+      }
     },
     "darkside-psychic": {
       "wykonawca": "Darkside",
-      "tytul": "Psychic"
+      "tytul": "Psychic",
+      "reakcje": {
+        "gotow-porzucic-gitary": "Podoba mi się. Możemy już porzucić gitary. Jestem gotów",
+        "gotow-na-elektronike": "Więcej tego samego, ale chyba jestem już gotów na elektronikę",
+        "dokad-dalej": "Dokąd mogę pójść dalej?"
+      }
     },
     "nicolas-jaar": {
       "wykonawca": "Nicolas Jaar",
-      "tytul": "Space Is Only Noise"
+      "tytul": "Space Is Only Noise",
+      "reakcje": {
+        "bardziej-skupione-na-wokalu": "Bardziej skupione na wokalu",
+        "za-geste-i-za-melodyjne": "Za gęste i za melodyjne jak na mój gust"
+      }
     },
     "villalobos-alcachofa": {
       "wykonawca": "Villalobos",
-      "tytul": "Alcachofa"
+      "tytul": "Alcachofa",
+      "reakcje": {}
     },
     "bonobo-black-sands": {
       "wykonawca": "Bonobo",
-      "tytul": "Black Sands"
+      "tytul": "Black Sands",
+      "reakcje": {
+        "bardziej-na-luzie": "Bardziej na luzie"
+      }
     },
     "tycho-dive": {
       "wykonawca": "Tycho",
-      "tytul": "Dive"
+      "tytul": "Dive",
+      "reakcje": {
+        "jak-film-z-lat-80": "Dziwniej. Chcę słuchać czegoś jak film edukacyjny z lat 80."
+      }
     },
     "boards-of-canada": {
       "wykonawca": "Boards of Canada",
-      "tytul": "Music Has the Right to Children"
+      "tytul": "Music Has the Right to Children",
+      "reakcje": {
+        "bardziej-elektrycznie": "Chcę czegoś bardziej „elektrycznego”"
+      }
     },
     "aphex-twin-ambient-works": {
       "wykonawca": "Aphex Twin",
-      "tytul": "Selected Ambient Works"
+      "tytul": "Selected Ambient Works",
+      "reakcje": {
+        "brzmi-staro-cos-nowszego": "To brzmi staro. Coś nowszego?"
+      }
     },
     "aphex-twin-drukqs": {
       "wykonawca": "Aphex Twin",
-      "tytul": "Drukqs"
+      "tytul": "Drukqs",
+      "reakcje": {
+        "bez-perkusji": "Nie ogarniam tej perkusji, ale reszta mi się podoba. Bez perkusji",
+        "dodac-rowny-bit": "Dodajmy do tego równy bit",
+        "jeszcze-dziksze-bity": "Te złożone bity są świetne. Mogą być jeszcze dziksze?"
+      }
     },
     "autechre-amber": {
       "wykonawca": "Autechre",
-      "tytul": "Amber"
+      "tytul": "Amber",
+      "reakcje": {
+        "wiecej-takiej-elektroniki": "No dobra, elektronika to nie tylko bezmyślne wciskanie guzików. Więcej takiej"
+      }
     },
     "fuck-buttons-tarot-sport": {
       "wykonawca": "Fuck Buttons",
-      "tytul": "Tarot Sport"
+      "tytul": "Tarot Sport",
+      "reakcje": {
+        "wiecej-ale-ciszej": "Więcej, ale ciszej"
+      }
     },
     "neu": {
       "wykonawca": "Neu!",
-      "tytul": "Neu!"
+      "tytul": "Neu!",
+      "reakcje": {
+        "to-samo-ale-elektronicznie": "To samo, ale elektronicznie",
+        "wiecej-wplywow-elektroniki": "Więcej wpływów elektroniki"
+      }
     },
     "kashiwa-daisuke": {
       "wykonawca": "Kashiwa Daisuke",
-      "tytul": "Program Music"
+      "tytul": "Program Music",
+      "reakcje": {
+        "glitchowa-perkusja": "Podoba mi się glitchowa perkusja",
+        "bardziej-ambientowe-fragmenty": "Podobają mi się bardziej ambientowe fragmenty"
+      }
     },
     "tangerine-dream-phaedra": {
       "wykonawca": "Tangerine Dream",
-      "tytul": "Phaedra"
+      "tytul": "Phaedra",
+      "reakcje": {
+        "krocej-i-beztrosko": "Takie syntezatory, ale krótsze utwory i beztroska radość",
+        "wiecej-ambientu": "Więcej ambientu"
+      }
     },
     "klaus-schulze-timewind": {
       "wykonawca": "Klaus Schulze",
-      "tytul": "Timewind"
+      "tytul": "Timewind",
+      "reakcje": {
+        "wiecej-perkusji": "Więcej perkusji",
+        "dodac-rowny-bit": "Dodajmy do tego równy bit"
+      }
     },
     "gottsching-e2-e4": {
       "wykonawca": "Manuel Göttsching",
-      "tytul": "E2-E4"
+      "tytul": "E2-E4",
+      "reakcje": {
+        "juz-w-pelni-elektronicznie": "Teraz już w pełni elektronicznie"
+      }
     },
     "mort-garson-plantasia": {
       "wykonawca": "Mort Garson",
-      "tytul": "Plantasia"
+      "tytul": "Plantasia",
+      "reakcje": {}
     },
     "global-communication": {
       "wykonawca": "Global Communication",
-      "tytul": "76:14"
+      "tytul": "76:14",
+      "reakcje": {
+        "jeszcze-wiecej-ambientu": "Jeszcze więcej ambientu"
+      }
     },
     "the-orb-ultraworld": {
       "wykonawca": "The Orb",
-      "tytul": "The Orb's Adventures Beyond the Ultraworld"
+      "tytul": "The Orb's Adventures Beyond the Ultraworld",
+      "reakcje": {
+        "troche-mniej-ambientu": "Coś trochę mniej ambientowego"
+      }
     },
     "machinedrum-rooms": {
       "wykonawca": "Machinedrum",
-      "tytul": "Room(s)"
+      "tytul": "Room(s)",
+      "reakcje": {
+        "perkusja-dziesiec-razy-mocniej": "Ta perkusja, tylko 10 razy głośniej i 10 razy bardziej szalona"
+      }
     },
     "flying-lotus-cosmogramma": {
       "wykonawca": "Flying Lotus",
-      "tytul": "Cosmogramma"
+      "tytul": "Cosmogramma",
+      "reakcje": {
+        "to-samo-ale-w-dzungli": "Chcę tego samego, ale w dżungli"
+      }
     },
     "kanye-west-808s": {
       "wykonawca": "Kanye West",
-      "tytul": "808s & Heartbreak"
+      "tytul": "808s & Heartbreak",
+      "reakcje": {
+        "fajne-hiphopowe-bity": "Daj mi fajne hip-hopowe bity",
+        "prawdziwy-rap": "Daj spokój, chcę PRAWDZIWEGO rapu"
+      }
     },
     "nujabes": {
       "wykonawca": "Nujabes",
-      "tytul": "Metaphorical Music"
+      "tytul": "Metaphorical Music",
+      "reakcje": {
+        "bujne-organiczne-brzmienia": "Potrzebuję więcej tych bujnych, organicznych brzmień",
+        "dziwniej-i-bardziej-koslawo": "Dziwniej! Bardziej koślawo!"
+      }
     },
     "girl-talk": {
       "wykonawca": "Girl Talk",
-      "tytul": "Feed the Animals"
+      "tytul": "Feed the Animals",
+      "reakcje": {
+        "wiecej-samplowania": "Łał, samplowanie jest super, więcej takich rzeczy!"
+      }
     },
     "avalanches-since-i-left-you": {
       "wykonawca": "The Avalanches",
-      "tytul": "Since I Left You"
+      "tytul": "Since I Left You",
+      "reakcje": {
+        "sample-z-hiphopowym-klimatem": "Więcej samplowania, ale z hip-hopowym klimatem",
+        "mroczniej-i-smutniej": "Mroczniej. Smutniej. Sample mogłyby być bardziej przetworzone"
+      }
     },
     "dj-shadow-endtroducing": {
       "wykonawca": "DJ Shadow",
-      "tytul": "Endtroducing....."
+      "tytul": "Endtroducing.....",
+      "reakcje": {
+        "wiecej-instrumentalnych-bitow": "Podobają mi się te instrumentalne bity. Więcej proszę"
+      }
     },
     "burial-untrue": {
       "wykonawca": "Burial",
-      "tytul": "Untrue"
+      "tytul": "Untrue",
+      "reakcje": {
+        "radosniej-i-lzej": "Radośniej, lżej. Skup się na bitach, nie na wokalu",
+        "bez-sampli-mroczny-klimat": "Wyrzuć sample, zostaw dobre bity i mroczny klimat"
+      }
     },
     "tokimonsta-midnight-menu": {
       "wykonawca": "TOKiMONSTA",
-      "tytul": "Midnight Menu"
+      "tytul": "Midnight Menu",
+      "reakcje": {
+        "jeszcze-dziwniej-i-bardziej-koslawo": "Jeszcze dziwniej! Jeszcze bardziej koślawo!",
+        "te-bity-ale-mrocznie-i-operowo": "Zostaw bity, ale niech będzie mrocznie i operowo",
+        "te-bity-ale-bardziej-kosmicznie": "Lubię te bity. A gdyby były bardziej rozmyte, kosmiczne?",
+        "gotow-na-klasyke": "Dziwne fragmenty mi nie przeszkadzają. Chyba jestem gotów na klasykę"
+      }
     },
     "massive-attack-mezzanine": {
       "wykonawca": "Massive Attack",
-      "tytul": "Mezzanine"
+      "tytul": "Mezzanine",
+      "reakcje": {
+        "klimat-buriala-byl-lepszy": "Klimat Buriala podobał mi się trochę bardziej"
+      }
     },
     "james-blake": {
       "wykonawca": "James Blake",
-      "tytul": "James Blake"
+      "tytul": "James Blake",
+      "reakcje": {}
     },
     "lone-galaxy-garden": {
       "wykonawca": "Lone",
-      "tytul": "Galaxy Garden"
+      "tytul": "Galaxy Garden",
+      "reakcje": {
+        "las-deszczowy-ale-mniej-szalony": "Muzyka lasu deszczowego, ale trochę mniej szalona",
+        "dziwne-wokale-i-perkusja": "Pokochałem dziwne wokale z kilku utworów. I perkusję"
+      }
     },
     "fsol-lifeforms": {
       "wykonawca": "The Future Sound of London",
-      "tytul": "Lifeforms"
+      "tytul": "Lifeforms",
+      "reakcje": {
+        "gotow-na-ambient": "Chyba jestem gotów na ambient"
+      }
     },
     "fsol-accelerator": {
       "wykonawca": "The Future Sound of London",
-      "tytul": "Accelerator"
+      "tytul": "Accelerator",
+      "reakcje": {
+        "wiecej": "Więcej!",
+        "jak-pod-wplywem": "Chcę się poczuć jak pod wpływem",
+        "szybka-mocna-perkusja": "Skup się na szybkiej, mocno uderzającej perkusji"
+      }
     },
     "venetian-snares": {
       "wykonawca": "Venetian Snares",
-      "tytul": "Rossz Csillag Alatt Született"
+      "tytul": "Rossz Csillag Alatt Született",
+      "reakcje": {
+        "spokojniejsza-perkusja": "Uspokój tę perkusję. Orkiestrowe sample mi się podobają"
+      }
     },
     "shpongle": {
       "wykonawca": "Shpongle",
-      "tytul": "Are You Shpongled?"
+      "tytul": "Are You Shpongled?",
+      "reakcje": {
+        "szybka-mocna-perkusja": "Skup się na szybkiej, mocno uderzającej perkusji",
+        "duza-kolekcja-do-tanca": "Lubię tę beztroską muzykę, przy której da się potańczyć. Daj mi dużą, przekrojową kolekcję"
+      }
     },
     "goldie-timeless": {
       "wykonawca": "Goldie",
-      "tytul": "Timeless"
+      "tytul": "Timeless",
+      "reakcje": {
+        "mrozne-pustkowie": "To, ale chcę się czuć jak na wyprawie przez mroźne pustkowie"
+      }
     },
     "orbital-brown-album": {
       "wykonawca": "Orbital",
-      "tytul": "Orbital (Brown Album)"
+      "tytul": "Orbital (Brown Album)",
+      "reakcje": {
+        "podobal-sie-halcyon": "Najbardziej podobał mi się „Halcyon + On + On”",
+        "nie-chce-przestac-tanczyc": "Nie chcę nigdy przestać tańczyć",
+        "mniej-melodii-bardziej-subtelnie": "Mniej melodii, bardziej subtelnie",
+        "polaczyc-ambient-z-tanecznym": "Połącz ambient z muzyką taneczną"
+      }
     },
     "brian-eno-ambient-2": {
       "wykonawca": "Brian Eno & Harold Budd",
-      "tytul": "Ambient 2: The Plateaux of Mirror"
+      "tytul": "Ambient 2: The Plateaux of Mirror",
+      "reakcje": {
+        "za-gesty-album": "Ten album jest dla mnie za gęsty",
+        "polaczyc-ambient-z-tanecznym": "Połącz ambient z muzyką taneczną"
+      }
     },
     "brian-eno-ambient-1": {
       "wykonawca": "Brian Eno",
-      "tytul": "Ambient 1: Music for Airports"
+      "tytul": "Ambient 1: Music for Airports",
+      "reakcje": {}
     },
     "jon-hopkins-immunity": {
       "wykonawca": "Jon Hopkins",
-      "tytul": "Immunity"
+      "tytul": "Immunity",
+      "reakcje": {
+        "pianino-bez-ciezkich-fragmentow": "Podobało mi się pianino, ale nie ciężkie fragmenty",
+        "ciezsze-fragmenty": "Podobały mi się cięższe fragmenty, np. „Collider”"
+      }
     },
     "helios-eingya": {
       "wykonawca": "Helios",
-      "tytul": "Eingya"
+      "tytul": "Eingya",
+      "reakcje": {}
     },
     "daft-punk-discovery": {
       "wykonawca": "Daft Punk",
-      "tytul": "Discovery"
+      "tytul": "Discovery",
+      "reakcje": {
+        "bardziej-plemiennie": "Fajne, ale może trochę bardziej… plemiennie?",
+        "brudniej": "BRUDNIEJ",
+        "duza-kolekcja-do-tanca": "Lubię tę beztroską muzykę, przy której da się potańczyć. Daj mi dużą, przekrojową kolekcję",
+        "klasyczna-taneczna-elektronika": "Więcej klasycznej tanecznej elektroniki z lat 90."
+      }
     },
     "justice-cross": {
       "wykonawca": "Justice",
-      "tytul": "† (Cross)"
+      "tytul": "† (Cross)",
+      "reakcje": {}
     },
     "northern-exposure": {
       "wykonawca": "Sasha & John Digweed",
-      "tytul": "Northern Exposure"
+      "tytul": "Northern Exposure",
+      "reakcje": {}
     }
-  },
-  "odpowiedzi": {
-    "lubie-rock": "Lubię rock",
-    "lubie-rap": "Lubię rap",
-    "zaczynam-od-discovery": "Zacznę od „Discovery” Daft Punk",
-    "to-jest-to": "To jest to! Zostaję przy tym albumie",
-    "to-wciaz-zwykly-rock": "Fajne, ale to w sumie zwykły rock!",
-    "nawet-to-za-duzo-elektroniki": "Nawet tu jest dla mnie za dużo elektroniki",
-    "wiecej-bitow-i-piskow": "Spodobały mi się te bity i elektroniczne piski. Więcej tego",
-    "jeszcze-nie-bez-gitar": "Fajne, ale nie jestem jeszcze gotów porzucić gitar",
-    "wiecej-elektroniki-z-wokalem": "Dziwne, ale dobre! Może więcej elektroniki, ale wciąż z wokalem",
-    "za-dziwne": "Za dziwne!",
-    "bez-wokalu-i-bardziej-skupione": "Wyrzuć wokal. Bardziej skupione",
-    "gotow-porzucic-gitary": "Podoba mi się. Możemy już porzucić gitary. Jestem gotów",
-    "gotow-na-elektronike": "Więcej tego samego, ale chyba jestem już gotów na elektronikę",
-    "dokad-dalej": "Dokąd mogę pójść dalej?",
-    "bardziej-skupione-na-wokalu": "Bardziej skupione na wokalu",
-    "za-geste-i-za-melodyjne": "Za gęste i za melodyjne jak na mój gust",
-    "bardziej-na-luzie": "Bardziej na luzie",
-    "jak-film-z-lat-80": "Dziwniej. Chcę słuchać czegoś jak film edukacyjny z lat 80.",
-    "bardziej-elektrycznie": "Chcę czegoś bardziej „elektrycznego”",
-    "brzmi-staro-cos-nowszego": "To brzmi staro. Coś nowszego?",
-    "elektronika-z-narastaniem": "Uwielbiam te narastania! Spróbuję elektroniki, która też tak robi",
-    "duzo-bardziej-minimalistycznie": "Dam radę, ale dużo bardziej minimalistycznie",
-    "postrockowa-struktura-i-rozmach": "Podoba mi się post-rockowa budowa utworów i ich rozmach",
-    "glitchowa-perkusja": "Podoba mi się glitchowa perkusja",
-    "bardziej-ambientowe-fragmenty": "Podobają mi się bardziej ambientowe fragmenty",
-    "wiecej-ale-ciszej": "Więcej, ale ciszej",
-    "to-samo-ale-elektronicznie": "To samo, ale elektronicznie",
-    "wiecej-wplywow-elektroniki": "Więcej wpływów elektroniki",
-    "juz-w-pelni-elektronicznie": "Teraz już w pełni elektronicznie",
-    "krocej-i-beztrosko": "Takie syntezatory, ale krótsze utwory i beztroska radość",
-    "wiecej-ambientu": "Więcej ambientu",
-    "wiecej-perkusji": "Więcej perkusji",
-    "dodac-rowny-bit": "Dodajmy do tego równy bit",
-    "wiecej-takiej-elektroniki": "No dobra, elektronika to nie tylko bezmyślne wciskanie guzików. Więcej takiej",
-    "bez-perkusji": "Nie ogarniam tej perkusji, ale reszta mi się podoba. Bez perkusji",
-    "jeszcze-dziksze-bity": "Te złożone bity są świetne. Mogą być jeszcze dziksze?",
-    "fajne-hiphopowe-bity": "Daj mi fajne hip-hopowe bity",
-    "prawdziwy-rap": "Daj spokój, chcę PRAWDZIWEGO rapu",
-    "bujne-organiczne-brzmienia": "Potrzebuję więcej tych bujnych, organicznych brzmień",
-    "dziwniej-i-bardziej-koslawo": "Dziwniej! Bardziej koślawo!",
-    "wiecej-samplowania": "Łał, samplowanie jest super, więcej takich rzeczy!",
-    "sample-z-hiphopowym-klimatem": "Więcej samplowania, ale z hip-hopowym klimatem",
-    "mroczniej-i-smutniej": "Mroczniej. Smutniej. Sample mogłyby być bardziej przetworzone",
-    "wiecej-instrumentalnych-bitow": "Podobają mi się te instrumentalne bity. Więcej proszę",
-    "jeszcze-dziwniej-i-bardziej-koslawo": "Jeszcze dziwniej! Jeszcze bardziej koślawo!",
-    "te-bity-ale-mrocznie-i-operowo": "Zostaw bity, ale niech będzie mrocznie i operowo",
-    "te-bity-ale-bardziej-kosmicznie": "Lubię te bity. A gdyby były bardziej rozmyte, kosmiczne?",
-    "gotow-na-klasyke": "Dziwne fragmenty mi nie przeszkadzają. Chyba jestem gotów na klasykę",
-    "radosniej-i-lzej": "Radośniej, lżej. Skup się na bitach, nie na wokalu",
-    "bez-sampli-mroczny-klimat": "Wyrzuć sample, zostaw dobre bity i mroczny klimat",
-    "klimat-buriala-byl-lepszy": "Klimat Buriala podobał mi się trochę bardziej",
-    "to-samo-ale-w-dzungli": "Chcę tego samego, ale w dżungli",
-    "las-deszczowy-ale-mniej-szalony": "Muzyka lasu deszczowego, ale trochę mniej szalona",
-    "dziwne-wokale-i-perkusja": "Pokochałem dziwne wokale z kilku utworów. I perkusję",
-    "perkusja-dziesiec-razy-mocniej": "Ta perkusja, tylko 10 razy głośniej i 10 razy bardziej szalona",
-    "spokojniejsza-perkusja": "Uspokój tę perkusję. Orkiestrowe sample mi się podobają",
-    "gotow-na-ambient": "Chyba jestem gotów na ambient",
-    "troche-mniej-ambientu": "Coś trochę mniej ambientowego",
-    "wiecej": "Więcej!",
-    "jak-pod-wplywem": "Chcę się poczuć jak pod wpływem",
-    "szybka-mocna-perkusja": "Skup się na szybkiej, mocno uderzającej perkusji",
-    "duza-kolekcja-do-tanca": "Lubię tę beztroską muzykę, przy której da się potańczyć. Daj mi dużą, przekrojową kolekcję",
-    "podobal-sie-halcyon": "Najbardziej podobał mi się „Halcyon + On + On”",
-    "nie-chce-przestac-tanczyc": "Nie chcę nigdy przestać tańczyć",
-    "mniej-melodii-bardziej-subtelnie": "Mniej melodii, bardziej subtelnie",
-    "polaczyc-ambient-z-tanecznym": "Połącz ambient z muzyką taneczną",
-    "jeszcze-wiecej-ambientu": "Jeszcze więcej ambientu",
-    "za-gesty-album": "Ten album jest dla mnie za gęsty",
-    "pianino-bez-ciezkich-fragmentow": "Podobało mi się pianino, ale nie ciężkie fragmenty",
-    "ciezsze-fragmenty": "Podobały mi się cięższe fragmenty, np. „Collider”",
-    "bardziej-plemiennie": "Fajne, ale może trochę bardziej… plemiennie?",
-    "brudniej": "BRUDNIEJ",
-    "klasyczna-taneczna-elektronika": "Więcej klasycznej tanecznej elektroniki z lat 90.",
-    "mrozne-pustkowie": "To, ale chcę się czuć jak na wyprawie przez mroźne pustkowie"
-  },
-  "wyszukiwanie": "https://www.youtube.com/results?search_query={zapytanie}"
+  }
 }
