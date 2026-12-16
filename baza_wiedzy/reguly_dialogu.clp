@@ -390,7 +390,7 @@
                     (opcje bardziej-plemiennie
                            brudniej
                            duza-kolekcja-do-tanca
-                           klasyczna-taneczna-elektronika
+                           nie-chce-przestac-tanczyc
                            to-jest-to))))
 
 (defrule pytaj-o-justice-cross

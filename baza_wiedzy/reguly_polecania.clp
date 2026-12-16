@@ -451,8 +451,8 @@
    =>
    (assert (polecony (krok (+ ?k 1)) (album northern-exposure) (powod duza-kolekcja-do-tanca))))
 
-(defrule daft-punk-discovery--klasyczna-taneczna-elektronika
+(defrule daft-punk-discovery--nie-chce-przestac-tanczyc
    (logical (polecony (krok ?k) (album daft-punk-discovery))
-            (ocena (krok ?k) (reakcja klasyczna-taneczna-elektronika)))
+            (ocena (krok ?k) (reakcja nie-chce-przestac-tanczyc)))
    =>
-   (assert (polecony (krok (+ ?k 1)) (album orbital-brown-album) (powod klasyczna-taneczna-elektronika))))
+   (assert (polecony (krok (+ ?k 1)) (album orbital-brown-album) (powod nie-chce-przestac-tanczyc))))

@@ -12,23 +12,28 @@
     "wniosek_naglowek": "Twój album to:",
     "wniosek_opis": "Długość twojej ścieżki: {liczba}. Jeśli chcesz, cofnij się i spróbuj innej drogi.",
     "powod": "bo: „{powod}”",
-    "wyszukiwanie": "https://www.youtube.com/results?search_query={zapytanie}"
+    "wyszukiwanie": "https://www.youtube.com/results?search_query={zapytanie}",
+    "zapytanie": "{wykonawca} {tytul} full album"
   },
   "pytania": {
     "wybor-startu": "Od czego zaczynamy?",
     "ocena-albumu": "Posłuchaj tego albumu. Co o nim myślisz?",
     "koniec-sciezki": "To koniec tej ścieżki na wykresie. Jeśli to nie to, cofnij się i spróbuj innej drogi."
   },
-  "start": {
-    "wykonawca": "Witaj!",
-    "tytul": "Wybierz, jaką muzykę lubisz, a poprowadzę cię przez kolejne albumy.",
-    "reakcje": {
-      "lubie-rock": "Lubię rock",
-      "lubie-rap": "Lubię rap",
-      "zaczynam-od-discovery": "Zacznę od „Discovery” Daft Punk"
+  "tematy": {
+    "gust-muzyczny": {
+      "wykonawca": "Witaj!",
+      "tytul": "Wybierz, jaką muzykę lubisz, a poprowadzę cię przez kolejne albumy.",
+      "reakcje": {
+        "lubie-rock": "Lubię rock",
+        "lubie-rap": "Lubię rap",
+        "zaczynam-od-discovery": "Zacznę od „Discovery” Daft Punk"
+      }
     }
   },
-  "to-jest-to": "To jest to! Zostaję przy tym albumie",
+  "reakcje_wspolne": {
+    "to-jest-to": "To jest to! Zostaję przy tym albumie"
+  },
   "albumy": {
     "radiohead-ok-computer": {
       "wykonawca": "Radiohead",
@@ -366,7 +371,7 @@
         "bardziej-plemiennie": "Fajne, ale może trochę bardziej… plemiennie?",
         "brudniej": "BRUDNIEJ",
         "duza-kolekcja-do-tanca": "Lubię tę beztroską muzykę, przy której da się potańczyć. Daj mi dużą, przekrojową kolekcję",
-        "klasyczna-taneczna-elektronika": "Więcej klasycznej tanecznej elektroniki z lat 90."
+        "nie-chce-przestac-tanczyc": "Nie chcę nigdy przestać tańczyć"
       }
     },
     "justice-cross": {

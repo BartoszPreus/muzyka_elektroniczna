@@ -69,12 +69,21 @@ class Aplikacja(tk.Tk):
     def album(self, temat):
         if temat in self.teksty["albumy"]:
             return self.teksty["albumy"][temat]
-        return self.teksty["start"]
+        return self.teksty["tematy"][temat]
 
     def reakcja(self, temat, symbol):
-        if symbol == "to-jest-to":
-            return self.teksty["to-jest-to"]
-        return self.album(temat)["reakcje"][symbol]
+        reakcje = self.album(temat)["reakcje"]
+        if symbol in reakcje:
+            return reakcje[symbol]
+        return self.teksty["reakcje_wspolne"][symbol]
+
+    def powod(self, poprzedni, symbol):
+        if poprzedni is not None:
+            return self.reakcja(poprzedni, symbol)
+        for opis in self.teksty["tematy"].values():
+            if symbol in opis["reakcje"]:
+                return opis["reakcje"][symbol]
+        return symbol
 
     def odswiez(self, zaznaczona=None):
         if zaznaczona is None:
@@ -136,10 +145,10 @@ class Aplikacja(tk.Tk):
         self.lista_sciezki.config(state="normal")
         self.lista_sciezki.delete("1.0", "end")
         sciezka = self.silnik.sciezka()
-        poprzedni = "start"
+        poprzedni = None
         for krok, album, powod in sciezka:
             opis = self.album(album)
-            powod_tekst = self.napisy["powod"].format(powod=self.reakcja(poprzedni, powod))
+            powod_tekst = self.napisy["powod"].format(powod=self.powod(poprzedni, powod))
             poprzedni = album
             self.lista_sciezki.insert("end", powod_tekst + "\n", "powod")
             linia = f"{krok}. {opis['wykonawca']} - {opis['tytul']}\n\n"
@@ -170,5 +179,6 @@ class Aplikacja(tk.Tk):
         if self.biezacy_album is None:
             return
         opis = self.album(self.biezacy_album)
-        zapytanie = urllib.parse.quote_plus(opis["wykonawca"] + " " + opis["tytul"] + " full album")
+        zapytanie = urllib.parse.quote_plus(self.napisy["zapytanie"].format(wykonawca=opis["wykonawca"],
+                                                                          tytul=opis["tytul"]))
         webbrowser.open(self.napisy["wyszukiwanie"].format(zapytanie=zapytanie))
