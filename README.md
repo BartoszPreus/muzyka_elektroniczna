@@ -1,6 +1,8 @@
 # Muzyka elektroniczna dla ludzi, którzy nie lubią muzyki elektronicznej
 
-**Autorzy:** _(uzupełnić)_
+**Autorzy:** 
+Oliwier Gołembiewski 164170
+Bartosz Preus 164056
 
 ## Opis działania
 Regułowy system ekspercki w CLIPS z interfejsem graficznym w Pythonie (tkinter). Wiedza pochodzi
