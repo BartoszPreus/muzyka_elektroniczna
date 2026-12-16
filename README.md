@@ -33,7 +33,8 @@ W katalogu projektu:
 pip install -r requirements.txt
 python main.py
 ```
-Kompilacja do pliku wykonywalnego (powstaje `dist\MuzykaElektroniczna.exe`):
+Kompilacja do pliku wykonywalnego. PyInstaller pakuje Pythona, clipspy, bazę wiedzy i pliki
+zasobów w jeden plik `dist\MuzykaElektroniczna.exe`, który działa bez instalowania czegokolwiek:
 ```
-pyinstaller --onefile --name MuzykaElektroniczna --add-data "baza_wiedzy;baza_wiedzy" --add-data "zasoby;zasoby" --collect-all clips main.py
+python -m PyInstaller --onefile --name MuzykaElektroniczna --add-data "baza_wiedzy;baza_wiedzy" --add-data "zasoby;zasoby" --collect-all clips main.py
 ```
