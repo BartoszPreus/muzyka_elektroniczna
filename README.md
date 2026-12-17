@@ -23,7 +23,7 @@ a reguły bazy wiedzy wnioskują, jaki album polecić dalej. Kończy się to, gd
 Okno konsoli pokazuje przebieg wnioskowania (dodawane/usuwane fakty i odpalane reguły).
 
 ## Wymagania
-- Python 3.9 lub nowszy (testowano na 3.12 i 3.14.5)
+- Python 3.9–3.14 (testowano na 3.14.4 i 3.14.5)
 - clipspy 1.0.6 (zawiera CLIPS 6.42, osobna instalacja CLIPS nie jest potrzebna)
 - PyInstaller 6.22.3 (tylko do kompilacji)
 

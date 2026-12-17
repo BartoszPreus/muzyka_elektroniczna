@@ -1,5 +1,2 @@
-# Python 3.9-3.14
-# clipspy: biblioteka CLIPS dla Pythona (uruchomienie aplikacji)
 clipspy==1.0.6
-# pyinstaller: kompilacja do pliku wykonywalnego (polecenie w README)
 pyinstaller==6.22.3
