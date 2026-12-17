@@ -24,11 +24,17 @@ class Silnik:
         if len(pytania) == 0:
             return None
         p = max(pytania, key=lambda f: f["krok"])
+        krok = p["krok"]
+        propozycje = [str(f["reakcja"]) for f in self.fakty("propozycja") if f["krok"] == krok]
+        rodzaj = str(p["rodzaj"])
+        for f in self.fakty("koniec-sciezki"):
+            if f["krok"] == krok:
+                rodzaj = "koniec-sciezki"
         return {
-            "krok": p["krok"],
+            "krok": krok,
             "temat": str(p["temat"]),
-            "rodzaj": str(p["rodzaj"]),
-            "opcje": [str(o) for o in p["opcje"]],
+            "rodzaj": rodzaj,
+            "opcje": propozycje + [str(o) for o in p["opcje"]],
         }
 
     def odpowiedz(self, krok, reakcja):

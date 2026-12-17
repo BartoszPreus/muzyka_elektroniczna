@@ -1,8 +1,8 @@
 # Muzyka elektroniczna dla ludzi, którzy nie lubią muzyki elektronicznej
 
 **Autorzy:** 
-Oliwier Gołembiewski 164170
-Bartosz Preus 164056
+- Oliwier Gołembiewski 164170
+- Bartosz Preus 164056
 
 ## Opis działania
 Regułowy system ekspercki w CLIPS z interfejsem graficznym w Pythonie (tkinter). Wiedza pochodzi
@@ -13,8 +13,9 @@ Po każdym albumie użytkownik wybiera swoją reakcję (np. „Nawet tu jest dla
 a reguły bazy wiedzy wnioskują, jaki album polecić dalej. Kończy się to, gdy użytkownik wybierze
 „To jest to!”. W dowolnym momencie można się cofnąć i spróbować innej ścieżki.
 
-- `baza_wiedzy/*.clp`: szablony faktów i 126 reguł (reguły polecania odpowiadają strzałkom
-  wykresu, reguły dialogu zadają kontekstowe pytania o polecony album),
+- `baza_wiedzy/*.clp`: szablony faktów i 201 reguł (reguły polecania odpowiadają strzałkom
+  wykresu, reguły dialogu zadają pytania o polecony album i proponują tylko te reakcje,
+  które prowadzą do albumów jeszcze nieobecnych na ścieżce),
 - `zasoby/teksty_pl.json`: teksty wyświetlane użytkownikowi (nazwy albumów, treść reakcji, napisy
   interfejsu); klucze w tym pliku to te same symbole, których używa baza wiedzy,
 - `silnik.py`: komunikacja z CLIPS przez clipspy, `gui.py`: interfejs, `main.py`: start programu.

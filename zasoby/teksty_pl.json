@@ -18,7 +18,7 @@
   "pytania": {
     "wybor-startu": "Od czego zaczynamy?",
     "ocena-albumu": "Posłuchaj tego albumu. Co o nim myślisz?",
-    "koniec-sciezki": "To koniec tej ścieżki na wykresie. Jeśli to nie to, cofnij się i spróbuj innej drogi."
+    "koniec-sciezki": "Wykres nie prowadzi stąd do albumów, których jeszcze nie było na twojej ścieżce. Jeśli to nie to, cofnij się i spróbuj innej drogi."
   },
   "tematy": {
     "gust-muzyczny": {
